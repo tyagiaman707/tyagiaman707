@@ -6,7 +6,6 @@
 
 
 <h1 align="center">Hey 👋, I'm Aman Tyagi</h1>
-<h3 align="center">As an experienced backend developer proficient in Spring Boot, I possess knowledge in Java programming and Data Structures and Algorithms (DSA). Currently, I am an apprentice at Geekster platform, where I am consistently enhancing my expertise in the technology field.My passion for programming has enabled me to gain a comprehensive understanding of various programming languages. I am highly motivated to expand my knowledge and skills further. I am committed, diligent, and constantly endeavoring to enhance my skills to achieve optimal outcomes.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tyagiaman707&label=Profile%20views&color=0e75b6&style=flat" alt="tyagiaman707" /> </p>
 
